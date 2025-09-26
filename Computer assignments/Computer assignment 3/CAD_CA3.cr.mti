@@ -1,0 +1,22 @@
+/home/reza/University/CAD/CA3/mult.v {1 {vlog -work work -vopt -stats=none /home/reza/University/CAD/CA3/mult.v
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module multiplier_8x8
+
+Top level modules:
+	multiplier_8x8
+
+} {} {}} /home/reza/University/CAD/CA3/fulladder.v {1 {vlog -work work -vopt -stats=none /home/reza/University/CAD/CA3/fulladder.v
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module full_adder
+
+Top level modules:
+	full_adder
+
+} {} {}} /home/reza/University/CAD/CA3/testbench_mult.v {1 {vlog -work work -vopt -stats=none /home/reza/University/CAD/CA3/testbench_mult.v
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module test_multiplier_gpt
+
+Top level modules:
+	test_multiplier_gpt
+
+} {} {}}
